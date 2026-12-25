@@ -7,6 +7,7 @@ Gaming creator running **Sorfuddin Warrior** and **Stars & Sirens**, and builder
 Reusable playbooks that teach an AI agent how to do a specific job well — the steps, the checks, and the mistakes to avoid.
 
 - [Channel-creation](https://github.com/abuaftab558/Channel-creation) — set up a YouTube channel end to end for any niche and content style
+- [free-game-claims](https://github.com/abuaftab558/free-game-claims) — check Epic, Steam and similar stores for free-to-keep games and claim them before offers end
 
 More skills are being published here one by one. Each repo is MIT licensed — free to use, share, and adapt with credit.
 
