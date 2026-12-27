@@ -8,6 +8,7 @@ Reusable playbooks that teach an AI agent how to do a specific job well — the 
 
 - [Channel-creation](https://github.com/abuaftab558/Channel-creation) — set up a YouTube channel end to end for any niche and content style
 - [free-game-claims](https://github.com/abuaftab558/free-game-claims) — check Epic, Steam and similar stores for free-to-keep games and claim them before offers end
+- [video-audio-verification](https://github.com/abuaftab558/video-audio-verification) — verify a finished video has full audible audio before upload
 
 More skills are being published here one by one. Each repo is MIT licensed — free to use, share, and adapt with credit.
 
